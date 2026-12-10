@@ -19,14 +19,14 @@ build:
 
   noarch: python
   script: {{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
-  number: 0
+  number: 1
 
 requirements:
   host:
     - python {{ python_min }}
     - setuptools >=75.0.0
     - wheel
-    - pip>=25.1
+    - pip >=25.1
   run:
     - python >={{ python_min }}
     - pyserial >=3.5
