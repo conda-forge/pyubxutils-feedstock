@@ -1,13 +1,13 @@
 {% set name = "pyubxutils" %}
-{% set version = "1.0.6" %}
+{% set version = "1.0.7" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/pyubxutils-{{ version }}.tar.gz
-  sha256: 87ab81b65e96d6ec533936fd7c540b3f2291cf6ed963514d6fabb9b8cb2b6fef
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pyubxutils-{{ version }}.tar.gz
+  sha256: e5bb4b4610b58d8f735e078701a6cdef43cdfcfe35b98865903c8dc2a1ef8373
 build:
   entry_points:
     - ubxsetrate = pyubxutils.ubxsetrate:main
