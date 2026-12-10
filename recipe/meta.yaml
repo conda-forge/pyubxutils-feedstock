@@ -1,5 +1,5 @@
 {% set name = "pyubxutils" %}
-{% set version = "1.0.6" %}
+{% set version = "1.0.7" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/pyubxutils-{{ version }}.tar.gz
-  sha256: 87ab81b65e96d6ec533936fd7c540b3f2291cf6ed963514d6fabb9b8cb2b6fef
+  sha256: e5bb4b4610b58d8f735e078701a6cdef43cdfcfe35b98865903c8dc2a1ef8373
 build:
   entry_points:
     - ubxsetrate = pyubxutils.ubxsetrate:main
@@ -19,18 +19,18 @@ build:
 
   noarch: python
   script: {{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
-  number: 0
+  number: 1
 
 requirements:
   host:
     - python {{ python_min }}
     - setuptools >=75.0.0
     - wheel
-    - pip
+    - pip >=25.1
   run:
     - python >={{ python_min }}
     - pyserial >=3.5
-    - pyubx2 >=1.2.59
+    - pyubx2 >=1.4.2
 
 test:
   imports:
